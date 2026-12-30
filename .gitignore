@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+dataset/train/*
+dataset/validation/*
+models/*.keras
+models/*.h5
